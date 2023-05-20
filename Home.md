@@ -42,7 +42,7 @@ Cobweb Shot - Places a cobweb wherever your arrow lands.
 
 - Web Bow
 
-Committed – Deal damage relative to the health of your enemy (20% chance)
+Committed – If you do 100 damage to an enemy, you do 1 more damage to them
 
 - Truthseeker
 
