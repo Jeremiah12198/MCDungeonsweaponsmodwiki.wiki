@@ -254,7 +254,7 @@ Smiting – Deals AOE damage to Undead in an area of 3 blocks (100% chance)
 - Cackling Broom
 
 
-Soul Devourer – Experience gained from experience orbs is dependent on the total soul devourer level between your mainhand and offhand weapon (offhand only contributes if it has dual wielding).
+Soul Devourer – Deal damage to enemy player based on how many levels they have
 
 - Soul Scythe
 
