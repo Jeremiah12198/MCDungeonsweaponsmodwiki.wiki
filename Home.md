@@ -213,7 +213,7 @@ Radiance Shot - Summons a healing cloud around target of ranged attack (20% chan
 
 - Love Spell Bow
 
-Rampaging – Chance to gain stacking haste on kill (10% chance)
+Rampaging – Half attack cooldown on successful hit
 
 - Dancer’s Sword
 
